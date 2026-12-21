@@ -1,25 +1,25 @@
 class Pattrick < Formula
   desc "Pattrick is a command line tool for managing Personal Access Tokens (PAT) in Azure DevOps."
   homepage "https://github.com/jvanbuel/pattrick"
-  version "0.8.0"
+  version "0.8.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/jvanbuel/pattrick/releases/download/v0.8.0/pattrick-cli-aarch64-apple-darwin.tar.gz"
-      sha256 "467193e273f296960a500ed14eb2baf94b35f2ac02b8a5c78504f8ffde1be6cf"
+      url "https://github.com/jvanbuel/pattrick/releases/download/v0.8.1/pattrick-cli-aarch64-apple-darwin.tar.gz"
+      sha256 "4ead0defa777686cc36d935475bfd410e6b2b3c949741bd85670c1748c7efc36"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/jvanbuel/pattrick/releases/download/v0.8.0/pattrick-cli-x86_64-apple-darwin.tar.gz"
-      sha256 "4ab0271c5145da1ff820d8b8502c6a43a2e1ce0afaf1e3d86ee6f499698ea975"
+      url "https://github.com/jvanbuel/pattrick/releases/download/v0.8.1/pattrick-cli-x86_64-apple-darwin.tar.gz"
+      sha256 "c0798a6b8b0e06c92835592ff10011d707a7373b156a55371307f55365c9f905"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/jvanbuel/pattrick/releases/download/v0.8.0/pattrick-cli-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "42ff5ec298a27da9669345e90ea60a819912e82f830c509245f2a9970325d4e1"
+      url "https://github.com/jvanbuel/pattrick/releases/download/v0.8.1/pattrick-cli-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "a004a94ef0620074a852d0fcad0e737fb6e7a9880d5ecdcb94d24156c4084400"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/jvanbuel/pattrick/releases/download/v0.8.0/pattrick-cli-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "d0edb66f30c957c01596c7b4e9904f90b455d4ce7d89ef6d0c3ab53f872fa55e"
+      url "https://github.com/jvanbuel/pattrick/releases/download/v0.8.1/pattrick-cli-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "77899f616cd497025b6056380aa6c607ab7d632066a846400a0fcafac5c0095d"
     end
   end
   license "MIT"
